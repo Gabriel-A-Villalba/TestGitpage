@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Interfaz Web</title>
+
+    <!-- Vinculación CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Mi Proyecto de Interfaz Web</h1>
+    <p>Ejemplo completo para la materia</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#formulario">Contacto</a>
+</nav>
+
+<div class="container">
+
+    <section id="inicio" class="card">
+        <h2>Inicio</h2>
+        <p>Este es un ejemplo de una interfaz web con HTML, CSS y JavaScript.</p>
+        <button onclick="mostrarMensaje()">Haz clic</button>
+    </section>
+
+    <section id="servicios" class="card">
+        <h2>Servicios</h2>
+        <ul>
+            <li>Diseño Web</li>
+            <li>Desarrollo Frontend</li>
+            <li>Testing de Interfaces</li>
+        </ul>
+    </section>
+
+    <section id="formulario" class="card">
+        <h2>Contacto</h2>
+
+        <form onsubmit="return validarFormulario()">
+            <label>Nombre:</label>
+            <input type="text" id="nombre">
+
+            <label>Email:</label>
+            <input type="email" id="email">
+
+            <label>Mensaje:</label>
+            <textarea id="mensaje"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="error" class="error"></p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 - Proyecto Interfaces Web</p>
+</footer>
+
+<!-- Vinculación JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
